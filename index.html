@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arthur Mesquita | Portfólio</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#f3f6ff;--tx:#14193a;--blue:#2b42d6;--sun:#ffd23f;--line:#c5cdf0}
+@media(prefers-color-scheme:dark){:root{--bg:#10142b;--tx:#e9ecff;--line:#343c6b}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font:1.08rem/1.6 'Bricolage Grotesque',system-ui,sans-serif}
+header{background:var(--blue);color:#fff;padding:1.5rem max(1.25rem,calc(50% - 30rem)) 4rem}
+nav{display:flex;gap:1.5rem;flex-wrap:wrap;margin-bottom:4rem}
+a{color:inherit;text-underline-offset:4px}
+h1{font-size:clamp(3.2rem,13vw,8.5rem);line-height:.9;letter-spacing:-.03em}
+header p{max-width:34rem;margin:1.5rem 0;font-size:1.25rem}
+.btn{display:inline-block;background:var(--sun);color:#14193a;padding:.8rem 1.3rem;font-weight:700;text-decoration:none;border-radius:6px}
+a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+main{max-width:62.5rem;margin:auto;padding:0 1.25rem}
+section{display:grid;grid-template-columns:1fr 2fr;gap:1.5rem;padding:3.5rem 0;border-bottom:1px solid var(--line)}
+h2{font-size:1.7rem;line-height:1.2}
+h3{font-size:2rem;line-height:1.15;margin-bottom:.75rem}
+p+p,ul,section .btn{margin-top:1rem}
+ul{padding-left:1.2rem}
+footer{padding:3rem 1.25rem;text-align:center}
+@media(max-width:640px){section{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<nav><a href="#sobre">Sobre</a><a href="#projeto">Projeto</a><a href="#contato">Contato</a></nav>
+<h1>Arthur<br>Mesquita</h1>
+<p>Estudante de Informática no Rio de Janeiro. Crio sites e quero começar minha carreira como Jovem Aprendiz.</p>
+<a class="btn" href="curriculo-arthur-mesquita.pdf" download>Baixar currículo (PDF)</a>
+</header>
+<main>
+<section id="sobre"><h2>Sobre mim</h2><div>
+<p>Estou no 2º ano do Ensino Médio no CT-RIO e faço o curso Técnico em Informática. Gosto de tecnologia e de transformar ideias em páginas que funcionam.</p>
+<p>Trabalho com HTML, CSS, JavaScript, GitHub e Visual Studio Code.</p>
+<p>Meu inglês é intermediário, entendo conversas sem legendas e textos em inglês, porém estou desenvolvendo a conversação.</p>
+</div></section>
+<section id="projeto"><h2>Projeto em destaque</h2><div>
+<h3>Estúdio da Praça</h3>
+<p>Site para um estúdio de tatuagem, publicado com GitHub Pages.</p>
+<ul><li>Perfis e trabalhos dos tatuadores</li><li>Login, cadastro e avaliações</li><li>Modo claro e escuro</li><li>Localização e contato</li></ul>
+<a class="btn" href="https://arthurmesqgg.github.io/EST-DIO/">Visitar o site</a>
+</div></section>
+<section id="contato"><h2>Contato</h2><div>
+<p>Quer conversar sobre uma vaga ou um projeto? Escreva para mim.</p>
+<a class="btn" href="mailto:arthurmesq.gg@gmail.com">arthurmesq.gg@gmail.com</a>
+</div></section>
+</main>
+<footer>Arthur Mesquita, Rio de Janeiro</footer>
+</body>
+</html>
